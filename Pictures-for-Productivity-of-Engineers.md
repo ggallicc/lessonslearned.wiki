@@ -7,3 +7,5 @@ Pairing developers (see the Agile board behind them)
 This is what Slack looks like:
 ![](http://blog.arkency.com/assets/images/remote-toolbox/slack_normal.png)
 
+Talking coders
+![](https://cdn-images-1.medium.com/max/800/1*pyqcGiifaMV8HxkDQyAgtg.jpeg)

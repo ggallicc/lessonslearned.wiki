@@ -9,3 +9,6 @@ This is what Slack looks like:
 
 Talking coders
 ![](https://cdn-images-1.medium.com/max/800/1*pyqcGiifaMV8HxkDQyAgtg.jpeg)
+
+Article
+[http://techcrunch.com/2014/10/16/how-tech-companies-can-really-help-their-coders-hint-not-more-free-lunches/](http://techcrunch.com/2014/10/16/how-tech-companies-can-really-help-their-coders-hint-not-more-free-lunches/)
